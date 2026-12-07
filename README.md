@@ -1,0 +1,14 @@
+# Job Match Agent (work in progress)
+
+An AI agent that compares a job ad with a CV and returns a fit score,
+matched skills, gaps and improvement tips.
+
+**Planned stack:** Python, LangGraph, OpenAI SDK, FastAPI, pytest, GitHub Actions, Render
+
+## Roadmap
+- [done] Project setup and first LLM call
+- [ ] Structured JSON output
+- [ ] LangGraph agent (extract and match)
+- [ ] FastAPI endpoint
+- [ ] Tests with a mocked LLM
+- [ ] CI and deployment
