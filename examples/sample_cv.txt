@@ -1,0 +1,10 @@
+Recent IT Engineering graduate (Centria University of Applied Sciences, 2026), looking for junior software developer roles.
+Full-stack developer, mainly with the MERN stack (MongoDB, Express, React, Node.js) and JavaScript.
+Python: top grade in Fundamentals of Python programming; also C# and relational databases with SQL.
+Studied algorithms and data structures, software testing, advanced web development, mobile development and IoT (top grades).
+Cloud: completed Cloud foundations and operations; deployed web apps on Microsoft Azure.
+Project: Guest Request Board, a React and Go app where guests submit requests and staff mark them done.
+Project: Job Match Agent (in progress), a Python, FastAPI and OpenAI SDK app, now adding LangGraph.
+Tools: Git and GitHub, VS Code, Linux, REST APIs, AI-assisted development.
+Work: shift leader since 2018, leading a multicultural team and handling daily operations.
+Languages: English proficient, Finnish A2.

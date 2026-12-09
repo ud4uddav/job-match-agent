@@ -1,0 +1,15 @@
+Next-Gen Software Developer (TalentSeek Oy)
+
+What we expect from you:
+- You are proficient in Python and preferably also TypeScript.
+- You are familiar with artificial intelligence libraries such as LangGraph, LangChain, OpenAI SDK.
+- You are really interested in LLM technology and its application.
+- You are entrepreneurial, proactive, straightforward and ready to take true ownership of your responsibilities.
+- You are a university student or recent graduate, whose major may be Machine Learning, Software Development, Data Science, Computer Science, or another field focusing on the same topics.
+
+Project roles could include:
+- Designing and prototyping Gen AI solutions.
+- Building agents and AI applications (e.g. Langchain, Langgraph).
+- Integrations with OpenAI and other LLM services.
+- Development of frontend, backend and full-stack technologies.
+- Database management.
