@@ -7,8 +7,8 @@ matched skills, gaps and improvement tips.
 
 ## Roadmap
 - [done] Project setup and first LLM call
-- [ ] Structured JSON output
-- [ ] LangGraph agent (extract and match)
+- [done] Structured JSON output
+- [done] LangGraph agent (extract and match)
 - [ ] FastAPI endpoint
 - [ ] Tests with a mocked LLM
 - [ ] CI and deployment
