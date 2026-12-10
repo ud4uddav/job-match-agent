@@ -1,5 +1,7 @@
 # Job Match Agent (work in progress)
 
+![CI](https://github.com/ud4uddav/job-match-agent/actions/workflows/ci.yml/badge.svg)
+
 An AI agent that compares a job ad with a CV and returns a fit score,
 matched skills, gaps and improvement tips.
 
@@ -9,6 +11,6 @@ matched skills, gaps and improvement tips.
 - [done] Project setup and first LLM call
 - [done] Structured JSON output
 - [done] LangGraph agent (extract and match)
-- [ ] FastAPI endpoint
+- [done] FastAPI endpoint
+- [done] CI and deployment
 - [ ] Tests with a mocked LLM
-- [ ] CI and deployment
