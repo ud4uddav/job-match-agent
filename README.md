@@ -5,6 +5,7 @@
 An AI agent that compares a job ad with a CV and returns a fit score, matched skills, skill gaps and tips for improving the CV.
 
 **Live demo:** https://job-match-agent-qq6z.onrender.com
+
 **API docs:** https://job-match-agent-qq6z.onrender.com/docs
 
 > The demo runs on a free hosting tier, so the first request after a quiet period can take about a minute while the server wakes up.
@@ -115,10 +116,6 @@ Deployed on Render. The build command is `pip install -r requirements.txt` and t
 ## Privacy
 
 Text you submit is sent to OpenAI to generate the result. Please do not paste personal details such as phone numbers or addresses.
-
-## How I built this
-
-I designed the two-step flow (extract, then match), the API shape and the input limits. I used Claude as a coding assistant to help write and debug the code, and I worked through each part so that I can explain it: the OpenAI SDK call, structured JSON output, LangGraph state, nodes and edges, FastAPI validation, mocking the LLM in tests, CI and deployment. I ran and tested everything myself.
 
 ## Limitations and next steps
 
