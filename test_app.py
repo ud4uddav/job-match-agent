@@ -31,4 +31,10 @@ def test_api_match(monkeypatch):
 def test_api_rejects_long_input():
     client = TestClient(main.api)
     r = client.post("/match", json={"job_ad": "x" * 6000, "cv": "cv"})
-    assert r.status_code == 422
+    assert r.status_code == 422     
+
+def test_home_page():
+    client = TestClient(main.api)
+    r = client.get("/")
+    assert r.status_code == 200
+    assert "Job Match Agent" in r.text
